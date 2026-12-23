@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T21:22:00+08:00",
+ "updatedAt": "2026-12-23T10:36:28+08:00",
  "board": {
   "approvedSources": [],
   "channelChecks": [
@@ -567,7 +567,7 @@
   ],
   "sourceSummary": {
    "aiVideo": 39,
-   "candidatePending": 32,
+   "candidatePending": 38,
    "total": 70
   },
   "sources": [
